@@ -26,7 +26,7 @@ jobs:
       - name: Build Debug APK
         run: |
           chmod +x gradlew
-          ./gradlew assembleDebug --no-daemon
+          cd JAIDI_MUSIC_Android_Project && ./gradlew assembleDebug --no-daemon
 
       - name: Upload APK for Phone Download
         uses: actions/upload-artifact@v4
